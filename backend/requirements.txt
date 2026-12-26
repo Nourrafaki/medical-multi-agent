@@ -1,0 +1,26 @@
+# LangGraph & LangChain
+langgraph>=0.3.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langgraph-checkpoint>=2.0.0
+
+# LLM provider — Groq (gratuit, rapide)
+langchain-groq>=0.2.0
+
+# MCP integration (Phase 6)
+mcp>=1.0.0
+langchain-mcp-adapters>=0.1.0
+
+# API FastAPI (Phase 5)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+
+# LangGraph Studio (dev)
+langgraph-cli[inmem]>=0.1.55
+
+# Env management
+python-dotenv>=1.0.1
+
+# Bonus Phase 8 — Export PDF
+reportlab>=4.2.0

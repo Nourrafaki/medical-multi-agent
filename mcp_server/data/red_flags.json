@@ -1,0 +1,54 @@
+{
+  "red_flags": [
+    {
+      "symptoms": ["douleur thoracique", "dyspnée", "sueurs"],
+      "alert": "Suspicion de syndrome coronarien aigu — consultation urgente (SAMU 15)",
+      "level": "urgent"
+    },
+    {
+      "symptoms": ["céphalée brutale", "raideur de nuque", "fièvre"],
+      "alert": "Suspicion de méningite — consultation urgente (urgences)",
+      "level": "urgent"
+    },
+    {
+      "symptoms": ["douleur thoracique", "dyspnée"],
+      "alert": "Suspicion de pathologie cardio-pulmonaire — consultation rapide recommandée",
+      "level": "urgent"
+    },
+    {
+      "symptoms": ["déficit neurologique", "troubles de la parole", "déviation faciale"],
+      "alert": "Suspicion d'AVC — appeler le 15 immédiatement",
+      "level": "urgent"
+    },
+    {
+      "symptoms": ["douleur abdominale sévère", "rigidité abdominale"],
+      "alert": "Suspicion de péritonite ou urgence chirurgicale — consultation urgente",
+      "level": "urgent"
+    },
+    {
+      "symptoms": ["fièvre élevée", "éruption cutanée", "purpura"],
+      "alert": "Suspicion de purpura fulminans — appeler le 15 immédiatement",
+      "level": "urgent"
+    },
+    {
+      "symptoms": ["dyspnée", "cyanose"],
+      "alert": "Détresse respiratoire — consultation urgente",
+      "level": "urgent"
+    },
+    {
+      "symptoms": ["perte de conscience", "convulsions"],
+      "alert": "Urgence neurologique — appeler le 15",
+      "level": "urgent"
+    },
+    {
+      "symptoms": ["hémoptysie"],
+      "alert": "Présence de sang dans les crachats — consultation médicale rapide recommandée",
+      "level": "warning"
+    },
+    {
+      "symptoms": ["douleur thoracique"],
+      "alert": "Douleur thoracique isolée — surveillance et consultation médicale recommandée",
+      "level": "warning"
+    }
+  ]
+}
